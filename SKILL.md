@@ -5,7 +5,7 @@ description: >
   .nojekyll setup, placeholder guide, and GitHub Pages activation steps.
   Use cases: project docs site, blog, article/tutorial site, knowledge base, portfolio.
   Load whenever creating a standalone Docsify/GitHub Pages site of any kind.
-  For docs/ inside a project repo → see k-project/docs-site.md.
+  For docs/ inside a project repo → see k-project/references/docs-site.md.
 license: private
 metadata:
   author: KpihX
@@ -19,7 +19,7 @@ allowed-tools: Bash(*), "*"
 > **Concrete examples:** `$HOME/Work/techskills/` (live Docsify site), `$HOME/Work/Homelab/presentation/` — check via `k-qmd` or shell.
 > **Live example — `envision-copilot-presentation`:**
 > - Local: `$HOME/Labs/KpihX-Labs/AI/Envision/envision-copilot-presentation`
-> - GitHub: `https://github.com/KpihX/envision-copilot-presentation`
+> - GitHub: `https://github.com/kpihx-labs/envision-copilot-presentation`
 > - GitLab: `https://gitlab.com/kpihx-labs/ai/envision-copilot-presentation`
 
 ## Stack
@@ -48,7 +48,7 @@ my-site/
 | `assets/github-pages-index.html` | Docsify + VS Code dark theme, search, sidebar, inline code color fix |
 | `assets/_sidebar.md` | Generic Docsify sidebar with `.nojekyll` reminder |
 
-> **Template → gitlab URL unification (2026-08-15):** the techskills / 𝛱/TechSkills repo `templates/` files that pointed at these assets were **local symlinks**, now **unplugged**. External repos must reference these templates by their **gitlab URL** of the real `.agents` file, not a local symlink: `https://gitlab.com/kpihx/agents/-/blob/main/skills/k-git-pages/assets/<file>`. Source of truth stays in `.agents`.
+> **Template → gitlab URL unification (2026-08-15):** the techskills / 𝛱/TechSkills repo `templates/` files that pointed at these assets were **local symlinks**, now **unplugged**. External repos must reference these templates by their **gitlab URL** of the real `.agents` file, not a local symlink: `https://gitlab.com/kpihx-labs/agents/-/blob/main/skills/k-git-pages/assets/<file>`. Source of truth stays in `.agents`.
 
 ### Placeholders in `index.html`
 
@@ -56,7 +56,7 @@ my-site/
 |-------------|---------|
 | `SITE_TITLE` | `KpihX Ubuntu Live` |
 | `SITE_NAME` | `🐧 KpihX Ubuntu Live` |
-| `GITHUB_REPO_URL` | `https://github.com/kpihx/techskills` |
+| `GITHUB_REPO_URL` | `https://github.com/kpihx-labs/techskills` |
 | `SEARCH_PLACEHOLDER` | `🔍 Search tutorials...` |
 
 ### Placeholders in `_sidebar.md`
@@ -74,7 +74,7 @@ my-site/
 4. Copy `k-git/assets/Makefile.git` → repo root as `Makefile`
 5. Create `README.md` (site homepage), `CHANGELOG.md`, `TODO.md`
 6. Copy `k-project/assets/AGENTS.md` → `AGENTS.md` at repo root (gitignored by name via `k-git`'s global excludes)
-7. Push to GitHub
+7. Push to GitLab first, then GitHub (`make push`)
 8. GitHub repo → **Settings → Pages → Source: Deploy from branch → `main` / root**
 9. Wait ~1 min → live at `https://<username>.github.io/<repo>/`
 
@@ -93,7 +93,7 @@ https://github.com/USERNAME/REPO/blob/BRANCH/path/to/file.ext
 ```
 Example from techskills:
 ```markdown
-[`config.py`](https://github.com/kpihx/techskills/blob/master/assets/config.py)
+[`config.py`](https://github.com/kpihx-labs/techskills/blob/main/assets/config.py)
 ```
 
 > This rule applies to every `.md` in the Docsify site — tutorials, README, _sidebar references, etc.
