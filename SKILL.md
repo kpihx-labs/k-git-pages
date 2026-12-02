@@ -32,7 +32,6 @@ my-site/
 ├── _sidebar.md       ← Navigation panel
 ├── .nojekyll         ← MANDATORY — tells GitHub Pages not to run Jekyll
 ├── README.md         ← Site homepage content
-├── CHANGELOG.md
 ├── TODO.md
 ├── Makefile          ← from k-git/assets/Makefile.git (push, status, log)
 ├── assets/           ← images, diagrams
@@ -72,7 +71,7 @@ my-site/
 2. Copy `assets/_sidebar.md` → repo root as `_sidebar.md`
 3. `touch .nojekyll` at repo root
 4. Copy `k-git/assets/Makefile.git` → repo root as `Makefile`
-5. Create `README.md` (site homepage), `CHANGELOG.md`, `TODO.md`
+5. Create `README.md` (site homepage), `TODO.md`
 6. Copy `k-project/assets/AGENTS.md` → `AGENTS.md` at repo root (gitignored by name via `k-git`'s global excludes)
 7. Push to GitLab first, then GitHub (`make push`)
 8. GitHub repo → **Settings → Pages → Source: Deploy from branch → `main` / root**
