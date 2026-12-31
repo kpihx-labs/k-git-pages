@@ -16,9 +16,9 @@ allowed-tools: Bash(*), "*"
 
 > **Related skills:** `k-git` (push, remotes) · `k-project` (init, naming)
 > **Templates:** inspiration and baseline — adapt freely to project specifics; never follow blindly.
-> **Concrete examples:** `$HOME/Work/techskills/` (live Docsify site), `$HOME/Work/Homelab/presentation/` — check via `k-qmd` or shell.
+> **Concrete examples:** `$HOME/Work/<docs-repo>/` (live Docsify site), `$HOME/Work/<presentation-repo>/` — check via `k-qmd` or shell.
 > **Live example — `envision-copilot-presentation`:**
-> - Local: `$HOME/Labs/KpihX-Labs/AI/Envision/envision-copilot-presentation`
+> - Local: `$HOME/Labs/<workspace>/docs/<project>`
 > - GitHub: `https://github.com/kpihx-labs/envision-copilot-presentation`
 > - GitLab: `https://gitlab.com/kpihx-labs/ai/envision-copilot-presentation`
 
@@ -53,8 +53,8 @@ my-site/
 
 | Placeholder | Example |
 |-------------|---------|
-| `SITE_TITLE` | `KpihX Ubuntu Live` |
-| `SITE_NAME` | `🐧 KpihX Ubuntu Live` |
+| `SITE_TITLE` | `My Ubuntu Live` |
+| `SITE_NAME` | `🐧 My Ubuntu Live` |
 | `GITHUB_REPO_URL` | `https://github.com/kpihx-labs/techskills` |
 | `SEARCH_PLACEHOLDER` | `🔍 Search tutorials...` |
 
